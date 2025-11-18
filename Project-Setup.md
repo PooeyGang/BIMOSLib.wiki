@@ -1,5 +1,7 @@
 # Project Setup
 
+Make sure to patch your BIMOS Game with MelonLoader 0.6.5 or 0.6.6
+
 ## Environment Variables!!!!
 
 Please setup your environment variables like this for the BIMOS game you have downloaded! (Mono games only work for now)
